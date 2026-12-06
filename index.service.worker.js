@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796584457|3891611';
+const CACHE_VERSION = '1796585418|8238881';
 /** @type {string} */
 const CACHE_PREFIX = 'Embassy Duel-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
